@@ -1,0 +1,34 @@
+@media (max-width: 1024px) {
+  .desktop-only {
+    display: none !important;
+  }
+}
+
+@media (max-width: 850px) {
+  .feature-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .stats-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .primary-btn,
+  .secondary-btn,
+  button,
+  input:not([type="checkbox"]):not([type="radio"]),
+  select {
+    min-height: 42px;
+  }
+}
+
+@media (max-width: 480px) {
+  .primary-btn,
+  .secondary-btn {
+    border-radius: 12px;
+    padding: 11px 14px;
+    font-size: 14px;
+  }
+}

@@ -1,0 +1,130 @@
+.auth-page {
+  min-height: 100dvh;
+  display: grid;
+  place-items: center;
+  padding: var(--page-pad);
+  background:
+    radial-gradient(circle at top, rgba(197, 22, 31, 0.15), transparent 36%),
+    linear-gradient(180deg, #ffffff 0%, #f4f5f7 100%);
+  color: var(--text-main);
+}
+
+.auth-card {
+  width: min(500px, 100%);
+  padding: 28px;
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid rgba(20, 20, 20, 0.08);
+  box-shadow: var(--shadow-soft);
+  text-align: center;
+}
+
+.auth-card img {
+  width: 86px;
+  height: 86px;
+  object-fit: contain;
+  padding: 10px;
+  border-radius: 18px;
+  background: #f7f8fa;
+  margin: 0 auto 14px;
+}
+
+.auth-label {
+  margin: 0;
+  color: var(--accent-red);
+  font-size: 13px;
+  font-weight: 900;
+}
+
+.auth-card h1 {
+  margin: 8px 0 10px;
+  font-size: clamp(28px, 5vw, 44px);
+  letter-spacing: 0;
+  line-height: 1.08;
+}
+
+.auth-text {
+  margin: 0 auto 20px;
+  color: var(--text-muted);
+  line-height: 1.55;
+  max-width: 420px;
+  font-size: 15px;
+}
+
+.google-login-btn,
+.auth-link-button {
+  width: 100%;
+  min-height: 50px;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  border: none;
+  border-radius: 16px;
+  background: #17191c;
+  color: #fff;
+  font-weight: 900;
+  font-size: 15px;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.google-login-btn span {
+  width: 28px;
+  height: 28px;
+  display: grid;
+  place-items: center;
+  border-radius: 999px;
+  background: #fff;
+  color: #c5161f;
+  font-weight: 900;
+}
+
+.google-login-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.auth-error {
+  margin: 12px 0 0;
+  padding: 11px;
+  border-radius: 12px;
+  background: rgba(197, 22, 31, 0.08);
+  color: #c5161f;
+  font-size: 13px;
+  font-weight: 900;
+  line-height: 1.45;
+}
+
+.auth-back {
+  display: inline-flex;
+  margin-top: 16px;
+  color: var(--text-muted);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 900;
+}
+
+.auth-back:hover {
+  color: var(--accent-red);
+}
+
+@media (max-width: 560px) {
+  .auth-card {
+    padding: 20px;
+    border-radius: 18px;
+  }
+
+  .auth-card img {
+    width: 68px;
+    height: 68px;
+  }
+
+  .auth-card h1 {
+    font-size: 30px;
+  }
+
+  .auth-text {
+    font-size: 14px;
+  }
+}

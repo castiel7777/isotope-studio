@@ -1,0 +1,782 @@
+﻿[
+  {
+    "id": "easy_001",
+    "type": "text",
+    "checkMode": "auto",
+    "difficulty": "easy",
+    "category": "ზოგადი",
+    "question": "რამდენი თვეა ერთ წელიწადში?",
+    "correctAnswer": "12",
+    "acceptedAnswers": [
+      "12",
+      "თორმეტი",
+      "თორმეტი თვე"
+    ],
+    "pointsMode": "speed",
+    "isActive": true
+  },
+  {
+    "id": "easy_002",
+    "type": "text",
+    "checkMode": "auto",
+    "difficulty": "easy",
+    "category": "ზოგადი",
+    "question": "რა არის საქართველოს დედაქალაქი?",
+    "correctAnswer": "თბილისი",
+    "acceptedAnswers": [
+      "თბილისი",
+      "tbilisi"
+    ],
+    "pointsMode": "speed",
+    "isActive": true
+  },
+  {
+    "id": "easy_003",
+    "type": "text",
+    "checkMode": "auto",
+    "difficulty": "easy",
+    "category": "ზოგადი",
+    "question": "რამდენია 2 + 2?",
+    "correctAnswer": "4",
+    "acceptedAnswers": [
+      "4",
+      "ოთხი"
+    ],
+    "pointsMode": "speed",
+    "isActive": true
+  },
+  {
+    "id": "easy_004",
+    "type": "text",
+    "checkMode": "auto",
+    "difficulty": "easy",
+    "category": "ზოგადი",
+    "question": "რამდენი დღეა ერთ კვირაში?",
+    "correctAnswer": "7",
+    "acceptedAnswers": [
+      "7",
+      "შვიდი"
+    ],
+    "pointsMode": "speed",
+    "isActive": true
+  },
+  {
+    "id": "easy_005",
+    "type": "text",
+    "checkMode": "auto",
+    "difficulty": "easy",
+    "category": "ზოგადი",
+    "question": "რა არის წყლის ქიმიური ფორმულა?",
+    "correctAnswer": "H2O",
+    "acceptedAnswers": [
+      "h2o",
+      "H2O"
+    ],
+    "pointsMode": "speed",
+    "isActive": true
+  },
+  {
+    "id": "easy_006",
+    "type": "text",
+    "checkMode": "auto",
+    "difficulty": "easy",
+    "category": "ზოგადი",
+    "question": "რა ჰქვია დედამიწის ბუნებრივ თანამგზავრს?",
+    "correctAnswer": "მთვარე",
+    "acceptedAnswers": [
+      "მთვარე",
+      "moon"
+    ],
+    "pointsMode": "speed",
+    "isActive": true
+  },
+  {
+    "id": "easy_007",
+    "type": "text",
+    "checkMode": "auto",
+    "difficulty": "easy",
+    "category": "ზოგადი",
+    "question": "რომელი თვეა წელიწადის პირველი თვე?",
+    "correctAnswer": "იანვარი",
+    "acceptedAnswers": [
+      "იანვარი",
+      "january"
+    ],
+    "pointsMode": "speed",
+    "isActive": true
+  },
+  {
+    "id": "easy_008",
+    "type": "text",
+    "checkMode": "auto",
+    "difficulty": "easy",
+    "category": "ზოგადი",
+    "question": "რომელი მიმართულებიდან ამოდის მზე?",
+    "correctAnswer": "აღმოსავლეთი",
+    "acceptedAnswers": [
+      "აღმოსავლეთი",
+      "აღმოსავლეთიდან",
+      "east"
+    ],
+    "pointsMode": "speed",
+    "isActive": true
+  },
+  {
+    "id": "easy_009",
+    "type": "text",
+    "checkMode": "auto",
+    "difficulty": "easy",
+    "category": "ზოგადი",
+    "question": "რამდენი ასოა ინგლისურ ანბანში?",
+    "correctAnswer": "26",
+    "acceptedAnswers": [
+      "26",
+      "ოცდაექვსი"
+    ],
+    "pointsMode": "speed",
+    "isActive": true
+  },
+  {
+    "id": "easy_010",
+    "type": "text",
+    "checkMode": "auto",
+    "difficulty": "easy",
+    "category": "ზოგადი",
+    "question": "რამდენი თითი აქვს ადამიანს ერთ ხელზე?",
+    "correctAnswer": "5",
+    "acceptedAnswers": [
+      "5",
+      "ხუთი"
+    ],
+    "pointsMode": "speed",
+    "isActive": true
+  },
+  {
+    "id": "easy_011",
+    "type": "text",
+    "checkMode": "auto",
+    "difficulty": "easy",
+    "category": "ზოგადი",
+    "question": "რა ჰქვია საქართველოს ეროვნულ ვალუტას?",
+    "correctAnswer": "ლარი",
+    "acceptedAnswers": [
+      "ლარი",
+      "lari"
+    ],
+    "pointsMode": "speed",
+    "isActive": true
+  },
+  {
+    "id": "easy_012",
+    "type": "text",
+    "checkMode": "auto",
+    "difficulty": "easy",
+    "category": "ზოგადი",
+    "question": "რომელი პლანეტაა ცნობილი როგორც წითელი პლანეტა?",
+    "correctAnswer": "მარსი",
+    "acceptedAnswers": [
+      "მარსი",
+      "mars"
+    ],
+    "pointsMode": "speed",
+    "isActive": true
+  },
+  {
+    "id": "medium_001",
+    "type": "text",
+    "checkMode": "auto",
+    "difficulty": "medium",
+    "category": "ზოგადი",
+    "question": "რომელ კონტინენტზე მდებარეობს ბრაზილია?",
+    "correctAnswer": "სამხრეთ ამერიკა",
+    "acceptedAnswers": [
+      "სამხრეთ ამერიკა",
+      "სამხრეთ ამერიკაში",
+      "south america"
+    ],
+    "pointsMode": "speed",
+    "isActive": true
+  },
+  {
+    "id": "medium_002",
+    "type": "text",
+    "checkMode": "auto",
+    "difficulty": "medium",
+    "category": "ზოგადი",
+    "question": "რომელი გაზია დედამიწის ატმოსფეროში ყველაზე მეტი?",
+    "correctAnswer": "აზოტი",
+    "acceptedAnswers": [
+      "აზოტი",
+      "nitrogen"
+    ],
+    "pointsMode": "speed",
+    "isActive": true
+  },
+  {
+    "id": "medium_003",
+    "type": "text",
+    "checkMode": "auto",
+    "difficulty": "medium",
+    "category": "ზოგადი",
+    "question": "რომელია იტალიის დედაქალაქი?",
+    "correctAnswer": "რომი",
+    "acceptedAnswers": [
+      "რომი",
+      "rome"
+    ],
+    "pointsMode": "speed",
+    "isActive": true
+  },
+  {
+    "id": "medium_004",
+    "type": "text",
+    "checkMode": "auto",
+    "difficulty": "medium",
+    "category": "ზოგადი",
+    "question": "რომელი ელემენტის ქიმიური სიმბოლოა Na?",
+    "correctAnswer": "ნატრიუმი",
+    "acceptedAnswers": [
+      "ნატრიუმი",
+      "sodium"
+    ],
+    "pointsMode": "speed",
+    "isActive": true
+  },
+  {
+    "id": "medium_005",
+    "type": "text",
+    "checkMode": "auto",
+    "difficulty": "medium",
+    "category": "ზოგადი",
+    "question": "რომელია მსოფლიოს უდიდესი ოკეანე?",
+    "correctAnswer": "წყნარი ოკეანე",
+    "acceptedAnswers": [
+      "წყნარი ოკეანე",
+      "წყნარი",
+      "pacific",
+      "pacific ocean"
+    ],
+    "pointsMode": "speed",
+    "isActive": true
+  },
+  {
+    "id": "medium_006",
+    "type": "text",
+    "checkMode": "auto",
+    "difficulty": "medium",
+    "category": "ზოგადი",
+    "question": "რომელ წელს დასრულდა მეორე მსოფლიო ომი?",
+    "correctAnswer": "1945",
+    "acceptedAnswers": [
+      "1945",
+      "1945 წელი"
+    ],
+    "pointsMode": "speed",
+    "isActive": true
+  },
+  {
+    "id": "medium_007",
+    "type": "text",
+    "checkMode": "auto",
+    "difficulty": "medium",
+    "category": "ზოგადი",
+    "question": "რამდენ გრადუსზე დუღს წყალი ზღვის დონეზე (ცელსიუსი)?",
+    "correctAnswer": "100",
+    "acceptedAnswers": [
+      "100",
+      "100°C",
+      "ასი"
+    ],
+    "pointsMode": "speed",
+    "isActive": true
+  },
+  {
+    "id": "medium_008",
+    "type": "text",
+    "checkMode": "auto",
+    "difficulty": "medium",
+    "category": "ზოგადი",
+    "question": "ვინ არის „ვეფხისტყაოსნის“ ავტორი?",
+    "correctAnswer": "შოთა რუსთაველი",
+    "acceptedAnswers": [
+      "შოთა რუსთაველი",
+      "რუსთაველი",
+      "shota rustaveli"
+    ],
+    "pointsMode": "speed",
+    "isActive": true
+  },
+  {
+    "id": "medium_009",
+    "type": "text",
+    "checkMode": "auto",
+    "difficulty": "medium",
+    "category": "ზოგადი",
+    "question": "რამდენი დღეა ნაკიან წელს?",
+    "correctAnswer": "366",
+    "acceptedAnswers": [
+      "366",
+      "სამას სამოცდაექვსი"
+    ],
+    "pointsMode": "speed",
+    "isActive": true
+  },
+  {
+    "id": "medium_010",
+    "type": "text",
+    "checkMode": "auto",
+    "difficulty": "medium",
+    "category": "ზოგადი",
+    "question": "რომელი ელემენტის სიმბოლოა O?",
+    "correctAnswer": "ჟანგბადი",
+    "acceptedAnswers": [
+      "ჟანგბადი",
+      "oxygen"
+    ],
+    "pointsMode": "speed",
+    "isActive": true
+  },
+  {
+    "id": "medium_011",
+    "type": "text",
+    "checkMode": "auto",
+    "difficulty": "medium",
+    "category": "ზოგადი",
+    "question": "რომელი სრუტით უკავშირდება შავი ზღვა მარმარილოს ზღვას?",
+    "correctAnswer": "ბოსფორის სრუტე",
+    "acceptedAnswers": [
+      "ბოსფორის სრუტე",
+      "ბოსფორი",
+      "bosphorus",
+      "bosphorus strait"
+    ],
+    "pointsMode": "speed",
+    "isActive": true
+  },
+  {
+    "id": "medium_012",
+    "type": "text",
+    "checkMode": "auto",
+    "difficulty": "medium",
+    "category": "ზოგადი",
+    "question": "რომელია ადამიანის სხეულის ყველაზე დიდი ორგანო?",
+    "correctAnswer": "კანი",
+    "acceptedAnswers": [
+      "კანი",
+      "skin"
+    ],
+    "pointsMode": "speed",
+    "isActive": true
+  },
+  {
+    "id": "hard_001",
+    "type": "text",
+    "checkMode": "auto",
+    "difficulty": "hard",
+    "category": "ზოგადი",
+    "question": "რამდენია სინათლის სიჩქარე ვაკუუმში (კმ/წმ)?",
+    "correctAnswer": "299792",
+    "acceptedAnswers": [
+      "299792",
+      "299 792",
+      "300000"
+    ],
+    "pointsMode": "speed",
+    "isActive": true
+  },
+  {
+    "id": "hard_002",
+    "type": "text",
+    "checkMode": "auto",
+    "difficulty": "hard",
+    "category": "ზოგადი",
+    "question": "ვინ იყო პირველი ადამიანი კოსმოსში?",
+    "correctAnswer": "იური გაგარინი",
+    "acceptedAnswers": [
+      "იური გაგარინი",
+      "გაგარინი",
+      "yuri gagarin"
+    ],
+    "pointsMode": "speed",
+    "isActive": true
+  },
+  {
+    "id": "hard_003",
+    "type": "text",
+    "checkMode": "auto",
+    "difficulty": "hard",
+    "category": "ზოგადი",
+    "question": "რა არის ოქროს ატომური ნომერი პერიოდულ ცხრილში?",
+    "correctAnswer": "79",
+    "acceptedAnswers": [
+      "79",
+      "სამოცდაცხრამეტი"
+    ],
+    "pointsMode": "speed",
+    "isActive": true
+  },
+  {
+    "id": "hard_004",
+    "type": "text",
+    "checkMode": "auto",
+    "difficulty": "hard",
+    "category": "ზოგადი",
+    "question": "რომელი ელემენტის სიმბოლოა W?",
+    "correctAnswer": "ტუნგსტენი",
+    "acceptedAnswers": [
+      "ტუნგსტენი",
+      "wolfram",
+      "tungsten"
+    ],
+    "pointsMode": "speed",
+    "isActive": true
+  },
+  {
+    "id": "hard_005",
+    "type": "text",
+    "checkMode": "auto",
+    "difficulty": "hard",
+    "category": "ზოგადი",
+    "question": "რა არის ავოგადროს რიცხვის მიახლოებითი მნიშვნელობა?",
+    "correctAnswer": "6.02×10^23",
+    "acceptedAnswers": [
+      "6.02×10^23",
+      "6.02e23",
+      "6.02*10^23",
+      "6.022e23"
+    ],
+    "pointsMode": "speed",
+    "isActive": true
+  },
+  {
+    "id": "hard_006",
+    "type": "text",
+    "checkMode": "auto",
+    "difficulty": "hard",
+    "category": "ზოგადი",
+    "question": "რომელი მეცნიერი იყო დნმ-ის ორმაგი სპირალის ერთ-ერთი აღმომჩენი?",
+    "correctAnswer": "ჯეიმზ უოტსონი",
+    "acceptedAnswers": [
+      "ჯეიმზ უოტსონი",
+      "ფრენსის კრიკი",
+      "james watson",
+      "francis crick"
+    ],
+    "pointsMode": "speed",
+    "isActive": true
+  },
+  {
+    "id": "hard_007",
+    "type": "text",
+    "checkMode": "auto",
+    "difficulty": "hard",
+    "category": "ზოგადი",
+    "question": "რამდენია წყლის გაყინვის ტემპერატურა კელვინში?",
+    "correctAnswer": "273.15",
+    "acceptedAnswers": [
+      "273.15",
+      "273",
+      "273k",
+      "273.15k"
+    ],
+    "pointsMode": "speed",
+    "isActive": true
+  },
+  {
+    "id": "hard_008",
+    "type": "text",
+    "checkMode": "auto",
+    "difficulty": "hard",
+    "category": "ზოგადი",
+    "question": "რომელ თარიღს აღინიშნება საქართველოს დამოუკიდებლობის დღე?",
+    "correctAnswer": "26 მაისი",
+    "acceptedAnswers": [
+      "26 მაისი",
+      "26/05",
+      "26 may",
+      "ოცდაექვსი მაისი"
+    ],
+    "pointsMode": "speed",
+    "isActive": true
+  },
+  {
+    "id": "hard_009",
+    "type": "text",
+    "checkMode": "auto",
+    "difficulty": "hard",
+    "category": "ზოგადი",
+    "question": "ვინ შექმნა პროგრამირების ენა Python?",
+    "correctAnswer": "გვიდო ვან როსუმი",
+    "acceptedAnswers": [
+      "გვიდო ვან როსუმი",
+      "guido van rossum",
+      "van rossum"
+    ],
+    "pointsMode": "speed",
+    "isActive": true
+  },
+  {
+    "id": "hard_010",
+    "type": "text",
+    "checkMode": "auto",
+    "difficulty": "hard",
+    "category": "ზოგადი",
+    "question": "რომელ წელს დასრულდა პირველი მსოფლიო ომი?",
+    "correctAnswer": "1918",
+    "acceptedAnswers": [
+      "1918",
+      "1918 წელი"
+    ],
+    "pointsMode": "speed",
+    "isActive": true
+  },
+  {
+    "id": "hard_011",
+    "type": "text",
+    "checkMode": "auto",
+    "difficulty": "hard",
+    "category": "ზოგადი",
+    "question": "რომელ ქალაქში მდებარეობს გაეროს მთავარი შტაბ-ბინა?",
+    "correctAnswer": "ნიუ-იორკი",
+    "acceptedAnswers": [
+      "ნიუ-იორკი",
+      "ნიუ იორკი",
+      "new york",
+      "new york city"
+    ],
+    "pointsMode": "speed",
+    "isActive": true
+  },
+  {
+    "id": "hard_012",
+    "type": "text",
+    "checkMode": "auto",
+    "difficulty": "hard",
+    "category": "ზოგადი",
+    "question": "რომელია მსოფლიოს უდიდესი უდაბნო (ცხელი)?",
+    "correctAnswer": "საჰარა",
+    "acceptedAnswers": [
+      "საჰარა",
+      "sahara",
+      "sahara desert"
+    ],
+    "pointsMode": "speed",
+    "isActive": true
+  },
+  {
+    "id": "photo_location_001",
+    "type": "image_guess_location",
+    "checkMode": "manual",
+    "difficulty": "photo",
+    "category": "ზოგადი",
+    "question": "გამოიცანი ლოკაცია ფოტოების მიხედვით",
+    "correctAnswer": "პარიზი",
+    "acceptedAnswers": [
+      "პარიზი",
+      "paris",
+      "პარიზი საფრანგეთი"
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Eiffel_Tower_from_the_Tour_Montparnasse_3%2C_Paris_May_2014.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Tour_Eiffel_360_Panorama.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Eiffel_Tower_from_the_Trocadero_%2815832247254%29.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Autumn_evening_at_Eiffel_tower.jpg?width=900"
+    ],
+    "pointsMode": "manual_fixed",
+    "fixedPoints": 1000,
+    "isActive": true
+  },
+  {
+    "id": "photo_location_002",
+    "type": "image_guess_location",
+    "checkMode": "manual",
+    "difficulty": "photo",
+    "category": "ზოგადი",
+    "question": "გამოიცანი ლოკაცია ფოტოების მიხედვით",
+    "correctAnswer": "გიზის პირამიდები",
+    "acceptedAnswers": [
+      "გიზის პირამიდები",
+      "გიზა",
+      "ეგვიპტე",
+      "giza",
+      "pyramids of giza"
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Pyramids_of_the_Giza_Necropolis.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Giza-pyramids.JPG?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/All_Gizah_Pyramids.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Pyramids_at_Gizah.jpg?width=900"
+    ],
+    "pointsMode": "manual_fixed",
+    "fixedPoints": 1000,
+    "isActive": true
+  },
+  {
+    "id": "photo_location_003",
+    "type": "image_guess_location",
+    "checkMode": "manual",
+    "difficulty": "photo",
+    "category": "ზოგადი",
+    "question": "გამოიცანი ლოკაცია ფოტოების მიხედვით",
+    "correctAnswer": "ნიუ-იორკი",
+    "acceptedAnswers": [
+      "ნიუ-იორკი",
+      "ნიუ იორკი",
+      "new york",
+      "new york city"
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Statue_of_Liberty%2C_NY.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/New_York_-_Statue_of_Liberty_%284628635143%29.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Statue_of_Liberty%2C_New_York_City%2C_20231001_1037_0857.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Statue_of_Liberty_2001.jpg?width=900"
+    ],
+    "pointsMode": "manual_fixed",
+    "fixedPoints": 1000,
+    "isActive": true
+  },
+  {
+    "id": "photo_event_001",
+    "type": "image_guess_event",
+    "checkMode": "manual",
+    "difficulty": "photo",
+    "category": "ზოგადი",
+    "question": "გამოიცანი ისტორიული მოვლენა ფოტოების მიხედვით",
+    "correctAnswer": "მთვარეზე დაშვება",
+    "acceptedAnswers": [
+      "მთვარეზე დაშვება",
+      "აპოლო 11",
+      "apollo 11",
+      "moon landing"
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Apollo_11_bootprint.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Apollo_11_bootprint_-_GPN-2001-000014.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Buzz_Aldrin%27s_bootprint_on_the_Moon%2C_AS11-40-5877.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Apollo_11_bootprint_2.jpg?width=900"
+    ],
+    "pointsMode": "manual_fixed",
+    "fixedPoints": 1000,
+    "isActive": true
+  },
+  {
+    "id": "photo_event_002",
+    "type": "image_guess_event",
+    "checkMode": "manual",
+    "difficulty": "photo",
+    "category": "ზოგადი",
+    "question": "გამოიცანი ისტორიული მოვლენა ფოტოების მიხედვით",
+    "correctAnswer": "ბერლინის კედლის დაცემა",
+    "acceptedAnswers": [
+      "ბერლინის კედლის დაცემა",
+      "ბერლინის კედელი",
+      "fall of berlin wall",
+      "berlin wall"
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Berlin-Mauerfall-3-10-November-1989.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/West_and_East_Germans_at_the_Brandenburg_Gate_in_1989.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Fall_of_the_Berlin_Wall_1989%2C_people_walking.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Berlin_1989%2C_Fall_der_Mauer%2C_Chute_du_mur_10.jpg?width=900"
+    ],
+    "pointsMode": "manual_fixed",
+    "fixedPoints": 1000,
+    "isActive": true
+  },
+  {
+    "id": "photo_event_003",
+    "type": "image_guess_event",
+    "checkMode": "manual",
+    "difficulty": "photo",
+    "category": "ზოგადი",
+    "question": "გამოიცანი ისტორიული მოვლენა ფოტოების მიხედვით",
+    "correctAnswer": "ტიტანიკის ჩაძირვა",
+    "acceptedAnswers": [
+      "ტიტანიკის ჩაძირვა",
+      "ტიტანიკი",
+      "titanic sinking",
+      "titanic"
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Titanic_the_sinking.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Sinking_of_the_Titanic.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Titanic_sinking%2C_painting_by_Willy_St%C3%B6wer.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Titanicsinking.jpg?width=900"
+    ],
+    "pointsMode": "manual_fixed",
+    "fixedPoints": 1000,
+    "isActive": true
+  },
+  {
+    "id": "photo_person_001",
+    "type": "image_guess_person",
+    "checkMode": "manual",
+    "difficulty": "photo",
+    "category": "ზოგადი",
+    "question": "გამოიცანი პიროვნება ფოტოების მიხედვით",
+    "correctAnswer": "ალბერტ აინშტაინი",
+    "acceptedAnswers": [
+      "ალბერტ აინშტაინი",
+      "აინშტაინი",
+      "albert einstein",
+      "einstein"
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Albert_Einstein_Head.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Albert_Einstein_Head_cleaned.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Albert_Einstein_Head_%28cropped%29.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Albert_Einstein_1947a.jpg?width=900"
+    ],
+    "pointsMode": "manual_fixed",
+    "fixedPoints": 1000,
+    "isActive": true
+  },
+  {
+    "id": "photo_person_002",
+    "type": "image_guess_person",
+    "checkMode": "manual",
+    "difficulty": "photo",
+    "category": "ზოგადი",
+    "question": "გამოიცანი პიროვნება ფოტოების მიხედვით",
+    "correctAnswer": "ილონ მასკი",
+    "acceptedAnswers": [
+      "ილონ მასკი",
+      "ელონ მასკი",
+      "elon musk",
+      "musk"
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Elon_Musk_Royal_Society.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Elon_Musk_Royal_Society_crop.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Elon_Musk_Royal_Society_%28cropped%29.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Elon_Musk%2C_2018_%28cropped%29.jpg?width=900"
+    ],
+    "pointsMode": "manual_fixed",
+    "fixedPoints": 1000,
+    "isActive": true
+  },
+  {
+    "id": "photo_person_003",
+    "type": "image_guess_person",
+    "checkMode": "manual",
+    "difficulty": "photo",
+    "category": "ზოგადი",
+    "question": "გამოიცანი პიროვნება ფოტოების მიხედვით",
+    "correctAnswer": "შოთა რუსთაველი",
+    "acceptedAnswers": [
+      "შოთა რუსთაველი",
+      "რუსთაველი",
+      "shota rustaveli",
+      "rustaveli"
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Shota_Rustaveli_Statue_in_Tbilisi.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Shota_Rustaveli_Monument_%28Tbilisi%29.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Rustaveli_Statue_at_NPLG.JPG?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Tbilisi%2C_Georgia_%E2%80%94_Shota_Rustaveli_Monument_%26_Fountain.jpg?width=900"
+    ],
+    "pointsMode": "manual_fixed",
+    "fixedPoints": 1000,
+    "isActive": true
+  }
+]

@@ -1,0 +1,535 @@
+.room-lobby-page {
+  min-height: 100dvh;
+  padding: var(--page-pad);
+  background:
+    radial-gradient(circle at top, rgba(197, 22, 31, 0.11), transparent 34%),
+    linear-gradient(180deg, #ffffff 0%, #f4f5f7 100%);
+  color: #17191c;
+}
+
+.room-lobby-shell {
+  width: min(1200px, 100%);
+  margin: 0 auto;
+}
+
+.room-header {
+  display: flex;
+  align-items: stretch;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px;
+  border-radius: 17px;
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid rgba(20, 20, 20, 0.08);
+  box-shadow: var(--shadow-soft);
+  margin-bottom: 10px;
+}
+
+.room-title-block {
+  min-width: 0;
+}
+
+.room-kicker {
+  margin: 0;
+  color: #c5161f;
+  font-size: 13px;
+  font-weight: 900;
+}
+
+.room-header h1 {
+  margin: 5px 0 0;
+  font-size: clamp(25px, 4vw, 42px);
+  line-height: 1.1;
+  letter-spacing: 0;
+}
+
+.room-subtitle {
+  margin: 6px 0 0;
+  color: #727985;
+  font-size: 14px;
+  line-height: 1.35;
+}
+
+.room-code-panel {
+  min-width: 190px;
+  display: grid;
+  align-content: center;
+  justify-items: end;
+  gap: 6px;
+  padding: 10px;
+  border-radius: 14px;
+  background: #17191c;
+  color: #fff;
+}
+
+.room-code-panel span {
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.room-code-panel strong {
+  font-size: 24px;
+  letter-spacing: 2px;
+  line-height: 1;
+}
+
+.room-code-panel button {
+  min-height: 32px;
+  border: none;
+  border-radius: 999px;
+  padding: 0 10px;
+  background: #ffffff;
+  color: #17191c;
+  font-size: 12px;
+  font-weight: 900;
+  cursor: pointer;
+}
+
+.room-content-grid {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 10px;
+  align-items: start;
+}
+
+.room-sidebar {
+  display: grid;
+  gap: 9px;
+}
+
+.room-settings-card,
+.room-join-card {
+  padding: 12px;
+  border-radius: 15px;
+  background: rgba(255, 255, 255, 0.94);
+  border: 1px solid rgba(20, 20, 20, 0.08);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.045);
+}
+
+.room-settings-card h2 {
+  margin: 0 0 9px;
+  font-size: 17px;
+}
+
+.room-info-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 7px;
+}
+
+.room-info-row {
+  display: grid;
+  gap: 2px;
+  padding: 8px;
+  border-radius: 10px;
+  background: #f2f3f6;
+}
+
+.room-info-row span {
+  color: #727985;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.room-info-row strong {
+  color: #17191c;
+  font-size: 14px;
+  line-height: 1.15;
+}
+
+.room-join-card label {
+  display: block;
+  margin-bottom: 5px;
+  color: #727985;
+  font-weight: 800;
+  font-size: 13px;
+}
+
+.room-join-card input {
+  width: 100%;
+  min-height: 40px;
+  border-radius: 10px;
+  border: 1px solid rgba(20, 20, 20, 0.14);
+  background: #f7f8fa;
+  padding: 0 11px;
+  font-weight: 700;
+  outline: none;
+}
+
+.room-join-card input:focus {
+  border-color: #c5161f;
+  background: #fff;
+}
+
+.room-join-card input:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.room-host-note {
+  margin: 8px 0 0;
+  padding: 8px 9px;
+  border-radius: 10px;
+  background: rgba(23, 25, 28, 0.06);
+  color: #4a4f57;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.start-game-btn {
+  width: 100%;
+  min-height: 44px;
+  border: none;
+  border-radius: 12px;
+  background: #c5161f;
+  color: #ffffff;
+  font-weight: 900;
+  cursor: pointer;
+  box-shadow: var(--shadow-red);
+}
+
+.start-game-btn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.back-link {
+  min-height: 40px;
+  border-radius: 12px;
+  border: 1px solid rgba(20, 20, 20, 0.1);
+  background: #fff;
+  color: #727985;
+  text-decoration: none;
+  font-weight: 900;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+}
+
+.room-error {
+  margin: 0;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: rgba(197, 22, 31, 0.08);
+  color: #c5161f;
+  font-size: 13px;
+  font-weight: 900;
+}
+
+.teams-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 9px;
+}
+
+.team-card {
+  display: flex;
+  flex-direction: column;
+  min-height: 220px;
+  padding: 12px;
+  border-radius: 15px;
+  background: rgba(255, 255, 255, 0.95);
+  border: 1px solid rgba(20, 20, 20, 0.08);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.045);
+}
+
+.team-card-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.team-card-top p {
+  margin: 0 0 3px;
+  color: #c5161f;
+  font-size: 11px;
+  font-weight: 900;
+}
+
+.team-card-top h2 {
+  margin: 0;
+  font-size: 19px;
+  line-height: 1.18;
+  letter-spacing: 0;
+}
+
+.team-card-top span {
+  min-width: 38px;
+  height: 34px;
+  border-radius: 999px;
+  display: grid;
+  place-items: center;
+  background: #f2f3f6;
+  font-size: 12px;
+  font-weight: 900;
+}
+
+.team-rename-row {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 6px;
+  margin-bottom: 8px;
+}
+
+.team-rename-row input {
+  min-height: 36px;
+  border-radius: 10px;
+  border: 1px solid rgba(20, 20, 20, 0.14);
+  padding: 0 10px;
+  background: #f8f8fa;
+  outline: none;
+}
+
+.team-rename-row input:focus {
+  border-color: #c5161f;
+  background: #fff;
+}
+
+.rename-btn {
+  min-width: 68px;
+  min-height: 36px;
+  border: none;
+  border-radius: 10px;
+  background: #17191c;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.rename-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.team-avatar-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 7px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+
+.team-empty {
+  margin: 0;
+  width: 100%;
+  padding: 9px;
+  border-radius: 10px;
+  background: #f4f5f7;
+  color: #8f96a1;
+  font-size: 12px;
+  text-align: center;
+  font-weight: 800;
+}
+
+.team-avatar-item {
+  width: 50px;
+  display: grid;
+  gap: 4px;
+  justify-items: center;
+}
+
+.team-avatar-wrap {
+  position: relative;
+}
+
+.team-avatar-wrap img {
+  width: 36px;
+  height: 36px;
+  border-radius: 999px;
+  object-fit: cover;
+  border: 2px solid #fff;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.12);
+}
+
+.captain-dot {
+  position: absolute;
+  right: -8px;
+  bottom: -2px;
+  min-width: 24px;
+  height: 15px;
+  padding: 0 3px;
+  border-radius: 999px;
+  background: #c5161f;
+  color: #fff;
+  font-size: 8px;
+  font-weight: 900;
+  display: grid;
+  place-items: center;
+  border: 1px solid #fff;
+}
+
+.team-avatar-item small {
+  width: 100%;
+  color: #4b5160;
+  font-size: 10px;
+  text-align: center;
+  line-height: 1.2;
+  word-break: break-word;
+}
+
+.team-card > button {
+  width: 100%;
+  min-height: 40px;
+  margin-top: auto;
+  border: none;
+  border-radius: 10px;
+  background: #17191c;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 900;
+  cursor: pointer;
+}
+
+.team-card > button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.room-empty-card {
+  width: min(520px, 100%);
+  margin: 32px auto;
+  padding: 24px;
+  border-radius: 18px;
+  text-align: center;
+  background: #fff;
+  border: 1px solid rgba(20, 20, 20, 0.08);
+}
+
+.room-empty-card h1 {
+  margin: 0;
+}
+
+.room-empty-card p {
+  color: #727985;
+}
+
+.room-empty-card a {
+  display: inline-flex;
+  margin-top: 8px;
+  min-height: 40px;
+  padding: 0 14px;
+  border-radius: 10px;
+  align-items: center;
+  text-decoration: none;
+  color: #fff;
+  background: #17191c;
+  font-weight: 800;
+}
+
+@media (max-width: 980px) {
+  .room-content-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .room-sidebar {
+    grid-template-columns: minmax(0, 1fr) minmax(220px, 0.75fr);
+    align-items: start;
+  }
+
+  .start-game-btn,
+  .back-link,
+  .room-error,
+  .room-sidebar > .room-host-note {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 640px) {
+  .room-header {
+    display: grid;
+    gap: 9px;
+    padding: 12px;
+  }
+
+  .room-header h1 {
+    font-size: 26px;
+  }
+
+  .room-subtitle {
+    display: none;
+  }
+
+  .room-code-panel {
+    min-width: 0;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    justify-items: start;
+    padding: 9px;
+  }
+
+  .room-code-panel span {
+    grid-column: 1 / -1;
+  }
+
+  .room-code-panel strong {
+    font-size: 21px;
+  }
+
+  .room-sidebar {
+    grid-template-columns: 1fr;
+  }
+
+  .room-info-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 6px;
+  }
+
+  .room-info-row {
+    padding: 7px 6px;
+  }
+
+  .room-info-row span {
+    font-size: 10px;
+  }
+
+  .room-info-row strong {
+    font-size: 12px;
+  }
+
+  .teams-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .team-card {
+    min-height: 196px;
+    padding: 10px;
+    border-radius: 13px;
+  }
+
+  .team-card-top h2 {
+    font-size: 16px;
+  }
+
+  .team-card-top span {
+    min-width: 34px;
+    height: 30px;
+  }
+
+  .team-avatar-item {
+    width: 42px;
+  }
+
+  .team-avatar-wrap img {
+    width: 32px;
+    height: 32px;
+  }
+
+  .team-card > button {
+    min-height: 38px;
+    font-size: 12px;
+    line-height: 1.15;
+  }
+}
+
+@media (max-width: 380px) {
+  .teams-grid {
+    grid-template-columns: 1fr;
+  }
+}

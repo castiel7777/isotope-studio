@@ -1,0 +1,23 @@
+:root {
+  --text-main: #17191c;
+  --text-soft: #30343a;
+  --text-muted: #6f7680;
+
+  --accent-red: #c5161f;
+  --accent-red-dark: #99121a;
+
+  --bg-main: #f4f5f7;
+  --card-bg: #ffffff;
+
+  --border-light: rgba(20, 20, 20, 0.08);
+
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+
+  --shadow-soft: 0 14px 34px rgba(0, 0, 0, 0.06);
+  --shadow-red: 0 14px 32px rgba(197, 22, 31, 0.22);
+
+  --page-pad: clamp(12px, 3vw, 24px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+}

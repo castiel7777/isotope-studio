@@ -1,0 +1,65 @@
+.game-status-overlay {
+  min-height: 100dvh;
+  display: grid;
+  place-items: center;
+  padding: 18px;
+  background:
+    radial-gradient(circle at top, rgba(197, 22, 31, 0.14), transparent 35%),
+    linear-gradient(180deg, #ffffff 0%, #f4f5f7 100%);
+}
+
+.game-status-card {
+  width: min(540px, 100%);
+  padding: 24px;
+  border-radius: 20px;
+  text-align: center;
+  border: 1px solid rgba(20, 20, 20, 0.08);
+  background: rgba(255, 255, 255, 0.95);
+  box-shadow: var(--shadow-soft);
+}
+
+.game-status-card h2 {
+  margin: 0;
+  font-size: clamp(26px, 5vw, 42px);
+  line-height: 1.12;
+  letter-spacing: 0;
+}
+
+.game-status-card p {
+  margin: 12px 0 0;
+  color: #727985;
+  line-height: 1.55;
+}
+
+.game-status-card a {
+  margin-top: 18px;
+  min-height: 42px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 18px;
+  border-radius: 12px;
+  background: #17191c;
+  color: #ffffff;
+  font-weight: 900;
+  text-decoration: none;
+}
+
+.game-status-card.paused h2 {
+  color: #17191c;
+}
+
+.game-status-card.stopped h2 {
+  color: #c5161f;
+}
+
+@media (max-width: 480px) {
+  .game-status-card {
+    padding: 18px;
+    border-radius: 16px;
+  }
+
+  .game-status-card p {
+    font-size: 14px;
+  }
+}
